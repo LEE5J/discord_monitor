@@ -1,0 +1,13 @@
+[project]
+name = "discord-monitor"
+version = "0.1.0"
+description = "PoC for reading Discord Web DOM text and sending Telegram alerts"
+requires-python = ">=3.12"
+dependencies = [
+  "playwright==1.52.0",
+  "python-dotenv==1.0.1",
+  "requests==2.32.3",
+]
+
+[tool.uv]
+package = false

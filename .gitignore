@@ -1,0 +1,16 @@
+node_modules/
+.env
+dist/
+npm-debug.log*
+.venv/
+__pycache__/
+*.pyc
+.playwright/
+user_data/
+uv.lock
+.env
+monitor_keywords.json
+pending_chats.json
+current_*.txt
+run*.log
+monitors.json
